@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Materiais</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="logo">Letramento Digital</div>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="curso.html">Curso</a>
+    <a href="equipe.html">Equipe</a>
+    <a href="cadastro.html">Perfil</a>
+  </nav>
+</header>
+
+
+<section class="container reveal">
+  <div class="aula" onclick="toggle('a1')">Aula 1 – Introdução</div>
+  <div id="a1" class="conteudo oculto">
+    Apostila PDF<br>Slides<br>Vídeo
+  </div>
+
+  <div class="aula" onclick="toggle('a2')">Aula 2 – Internet</div>
+  <div id="a2" class="conteudo oculto">
+    Guia de segurança<br>Atividade<br>Vídeo
+  </div>
+</section>
+
+<script src="js/turma.js"></script>
+<script src="js/scroll.js"></script>
+</body>
+</html>

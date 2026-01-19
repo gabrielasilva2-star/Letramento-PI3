@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfil do Aluno</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="logo">Letramento Digital</div>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="curso.html">Curso</a>
+    <a href="equipe.html">Equipe</a>
+    <a href="cadastro.html">Perfil</a>
+  </nav>
+</header>
+
+<section class="container reveal">
+
+  <h2 class="section-title">Área do Aluno</h2>
+
+  <p style="max-width: 800px; color: var(--text-muted); margin-bottom: 40px;">
+    Esta é a área restrita do aluno, onde é possível realizar o cadastro,
+    acessar materiais do curso e acompanhar as turmas disponíveis.
+  </p>
+
+  <div class="cards-info">
+
+    <!-- LOGIN -->
+    <div class="card-info">
+      <h3>🔐 Acessar Conta</h3>
+
+      <form>
+        <input type="email" placeholder="E-mail" required>
+        <input type="password" placeholder="Senha" required>
+
+        <button type="submit">Entrar</button>
+
+        <p style="margin-top: 15px; font-size: 14px;">
+          <a href="#" style="color: var(--secondary); text-decoration: none;">
+            Esqueci minha senha
+          </a>
+        </p>
+      </form>
+    </div>
+
+    <!-- CADASTRO -->
+    <div class="card-info">
+      <h3>📝 Criar Conta</h3>
+
+      <form>
+        <input type="text" placeholder="Nome completo" required>
+        <input type="email" placeholder="E-mail" required>
+
+        <select required>
+          <option value="">Selecione sua turma</option>
+          <option>Turma A – Iniciante</option>
+          <option>Turma B – Básico</option>
+          <option>Turma C – Comunidade</option>
+        </select>
+
+        <input type="password" placeholder="Criar senha" required>
+        <input type="password" placeholder="Confirmar senha" required>
+
+        <button type="submit">Cadastrar</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- ÁREA SIMULADA DO ALUNO -->
+  <h2 class="section-title" style="margin-top: 70px;">Ambiente do Aluno (Simulação)</h2>
+
+  <div class="cards-info">
+
+    <div class="card-info">
+      <h3>📂 Materiais de Aula</h3>
+      <p style="color: var(--text-muted);">
+        Apostilas, apresentações e conteúdos complementares do curso.
+      </p>
+      <a href="#" class="btn">Acessar materiais</a>
+    </div>
+
+    <div class="card-info">
+      <h3>👥 Minhas Turmas</h3>
+      <p style="color: var(--text-muted);">
+        Visualização da turma em que o aluno está matriculado.
+      </p>
+      <a href="#" class="btn">Ver turma</a>
+    </div>
+
+    <div class="card-info">
+      <h3>📊 Progresso</h3>
+      <p style="color: var(--text-muted);">
+        Acompanhamento do andamento do curso.
+      </p>
+      <p style="margin-top:10px; color:#00d4ff;">✔ Progresso simulado</p>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <p>Projeto Integrador III – IF Sertão-PE</p>
+</footer>
+
+<script src="js/scroll.js"></script>
+</body>
+</html>

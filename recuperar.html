@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Recuperar Senha</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="logo">Letramento Digital</div>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="curso.html">Curso</a>
+    <a href="equipe.html">Equipe</a>
+    <a href="cadastro.html">Perfil</a>
+  </nav>
+</header>
+
+
+<section class="container reveal">
+  <h2 class="section-title">Recuperar Senha</h2>
+
+  <p>Informe seu e-mail cadastrado.</p>
+
+  <input type="email" id="recEmail" placeholder="E-mail">
+
+  <button onclick="recuperar()">Enviar link</button>
+
+  <p id="msg" style="margin-top:15px;"></p>
+
+  <p style="margin-top:15px;">
+    <a href="login.html" class="link">Voltar ao login</a>
+  </p>
+</section>
+
+<footer>
+  <p>Projeto Integrador III – IF Sertão-PE</p>
+</footer>
+
+<script src="js/recover.js"></script>
+<script src="js/scroll.js"></script>
+</body>
+</html>
